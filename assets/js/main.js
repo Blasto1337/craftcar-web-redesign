@@ -39,7 +39,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 
 // Intersection observer: fade-in on scroll
 const fadeEls = document.querySelectorAll(
-  '.service-card, .why-card, .stat-card, .contact__item, .about__text, .about__stats'
+  '.service-card, .why-card, .stat-card, .contact__item, .about__text, .about__stats, .price-card, .vip, .terms'
 );
 
 const observer = new IntersectionObserver(entries => {

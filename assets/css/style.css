@@ -743,6 +743,366 @@ ul { list-style: none; }
 }
 
 /* ===========================
+   KONTROLA VOZU – PODSTRÁNKA
+   =========================== */
+.hero--sub {
+  min-height: 72svh;
+}
+
+.hero__title--sub {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  max-width: 820px;
+}
+
+.nav__link--active {
+  color: var(--white);
+  background: rgba(255,255,255,0.1);
+}
+
+.btn--outline-dark {
+  background: transparent;
+  color: var(--dark);
+  border: 2px solid var(--grey-mid);
+}
+
+.btn--outline-dark:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.pricing__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.price-card {
+  position: relative;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  box-shadow: var(--shadow);
+  border: 2px solid transparent;
+  display: flex;
+  flex-direction: column;
+}
+
+.price-card--featured {
+  border-color: var(--red);
+}
+
+.price-card__tag {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red);
+  background: rgba(232,0,13,0.08);
+  padding: 4px 10px;
+  border-radius: 99px;
+  margin-bottom: 16px;
+}
+
+.price-card__title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.price-card__price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--red);
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.price-card__price-note {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--grey);
+}
+
+.price-card__lead {
+  color: var(--grey);
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.price-card__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+.price-card__list li {
+  position: relative;
+  padding-left: 26px;
+  font-size: 0.9rem;
+  color: var(--grey);
+  line-height: 1.6;
+}
+
+.price-card__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 8px;
+  border-left: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+  transform: rotate(-45deg);
+}
+
+.price-card__btn {
+  align-self: flex-start;
+}
+
+.vip {
+  max-width: 960px;
+  margin: 48px auto 0;
+  background: var(--dark);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 40px;
+}
+
+.vip .section-label {
+  color: #ff4d55;
+}
+
+.vip__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.vip__price {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #ff4d55;
+  margin-bottom: 12px;
+}
+
+.vip__price s {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.5);
+}
+
+.vip__lead {
+  color: rgba(255,255,255,0.75);
+  font-size: 0.95rem;
+}
+
+.vip__list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vip__list li {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.65;
+  padding-left: 16px;
+  border-left: 2px solid var(--red);
+}
+
+.vip__list strong {
+  color: var(--white);
+}
+
+.terms {
+  max-width: 960px;
+  margin: 24px auto 0;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 40px;
+  box-shadow: var(--shadow);
+}
+
+.terms__title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--dark);
+  margin-bottom: 20px;
+}
+
+.terms__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.terms__item h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 6px;
+}
+
+.terms__item p {
+  font-size: 0.9rem;
+  color: var(--grey);
+  line-height: 1.65;
+}
+
+.addons {
+  padding: 96px 0;
+  background: var(--white);
+}
+
+.addons .price-card {
+  background: var(--grey-light);
+  box-shadow: none;
+}
+
+.why__grid--4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.cta-band {
+  padding: 96px 0;
+  background: var(--grey-light);
+}
+
+.cta-band__inner {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.cta-band__text {
+  color: var(--grey);
+  margin-bottom: 8px;
+}
+
+.cta-band__addr {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+.cta-band__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.cta-band__actions .btn {
+  justify-content: center;
+}
+
+/* Upoutávka na hlavní stránce */
+.feature-banner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 28px;
+  align-items: center;
+  background: var(--dark);
+  color: var(--white);
+  border-radius: var(--radius);
+  padding: 32px 36px;
+  margin-bottom: 24px;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.feature-banner:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.feature-banner__icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  background: rgba(232,0,13,0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-banner__icon svg {
+  width: 30px;
+  height: 30px;
+  stroke: #ff4d55;
+}
+
+.feature-banner__badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ff4d55;
+  margin-bottom: 4px;
+}
+
+.feature-banner__title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.feature-banner__desc {
+  font-size: 0.92rem;
+  color: rgba(255,255,255,0.7);
+}
+
+@media (max-width: 1024px) {
+  .why__grid--4 {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .vip, .cta-band__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pricing__grid, .terms__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-banner {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .vip, .terms {
+    padding: 28px 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .why__grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .addons, .cta-band {
+    padding: 72px 0;
+  }
+}
+
+/* ===========================
    RESPONSIVE
    =========================== */
 @media (max-width: 1024px) {
