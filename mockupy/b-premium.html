@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mockup B – Prémiová černá | Craft Car</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --black: #000000;
+    --carbon: #1a1a1a;
+    --rule: #2e2e2e;
+    --silver: #a9afb3;
+    --white: #f5f5f5;
+    --red: #e8000d;
+    --font: 'Archivo', system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: var(--font); background: var(--black); color: var(--white); line-height: 1.6; font-size: 16px; font-weight: 400; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+  :focus-visible { outline: 2px solid var(--red); outline-offset: 4px; }
+
+  /* Široký řez písma je podpis této varianty */
+  .wide { font-stretch: 125%; font-weight: 800; letter-spacing: -.01em; line-height: .98; }
+
+  .btn { display: inline-flex; align-items: center; gap: 12px; padding: 16px 28px; font-weight: 600; font-size: .95rem; border: 1px solid var(--white); transition: background .25s, color .25s, border-color .25s; }
+  .btn:hover { background: var(--white); color: var(--black); }
+  .btn--red { background: var(--red); border-color: var(--red); color: #fff; }
+  .btn--red:hover { background: #fff; border-color: #fff; color: var(--black); }
+
+  /* Navigace */
+  .nav { position: absolute; top: 0; left: 0; right: 0; z-index: 3; }
+  .nav .wrap { display: flex; align-items: center; gap: 40px; padding-top: 22px; padding-bottom: 22px; }
+  .nav img { height: 46px; width: auto; }
+  .nav__links { display: flex; gap: 32px; margin-left: auto; font-size: .92rem; color: var(--silver); }
+  .nav__links a:hover { color: var(--white); }
+  .nav__phone { font-stretch: 112%; font-weight: 700; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 100svh; display: flex; align-items: flex-end; overflow: hidden; }
+  .hero__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 72% center; }
+  .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #000 0%, rgba(0,0,0,.55) 38%, rgba(0,0,0,.2) 70%, rgba(0,0,0,.6) 100%), linear-gradient(90deg, rgba(0,0,0,.7) 0%, rgba(0,0,0,0) 60%); }
+  .hero .wrap { position: relative; z-index: 2; padding-bottom: 72px; width: 100%; }
+  .hero h1 { font-size: clamp(2.8rem, 7.6vw, 7rem); max-width: 11ch; margin-bottom: 40px; }
+  .hero__row { display: flex; justify-content: space-between; align-items: end; gap: 40px; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,.25); padding-top: 28px; }
+  .hero__row p { color: var(--silver); max-width: 34em; font-size: 1.05rem; }
+  .hero__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+  /* Fakta */
+  .facts { border-bottom: 1px solid var(--rule); }
+  .facts .wrap { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .fact { padding: 40px 32px 40px 0; }
+  .fact + .fact { border-left: 1px solid var(--rule); padding-left: 32px; }
+  .fact b { display: block; font-stretch: 125%; font-weight: 700; font-size: 1.6rem; margin-bottom: 4px; }
+  .fact span { color: var(--silver); font-size: .95rem; }
+
+  /* Služby */
+  .services { padding: 128px 0; }
+  .services h2 { font-size: clamp(2.2rem, 4.4vw, 3.8rem); margin-bottom: 64px; max-width: 14ch; }
+  .srv { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; padding: 30px 0; border-top: 1px solid var(--rule); align-items: baseline; transition: padding-left .3s; }
+  .srv:last-child { border-bottom: 1px solid var(--rule); }
+  .srv h3 { font-stretch: 118%; font-weight: 600; font-size: clamp(1.3rem, 2.2vw, 1.9rem); }
+  .srv p { color: var(--silver); }
+  .srv:hover { padding-left: 16px; }
+  .srv:hover h3 { color: #fff; }
+
+  /* Kontrola před koupí */
+  .inspect { background: var(--carbon); display: grid; grid-template-columns: 1fr 1fr; }
+  .inspect__img { min-height: 560px; background: url('../assets/img/hero-dilna.webp') 62% center / cover; }
+  .inspect__body { padding: 96px 72px; }
+  .inspect__body small { display: block; color: var(--red); font-weight: 600; font-size: .95rem; margin-bottom: 18px; }
+  .inspect h2 { font-size: clamp(2rem, 3.6vw, 3.2rem); margin-bottom: 24px; }
+  .inspect p { color: var(--silver); max-width: 32em; margin-bottom: 40px; }
+  .price-row { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--rule); margin-bottom: 40px; }
+  .price-row div { padding: 24px 0; }
+  .price-row div + div { border-left: 1px solid var(--rule); padding-left: 28px; }
+  .price-row b { display: block; font-stretch: 125%; font-weight: 800; font-size: 2rem; }
+  .price-row span { color: var(--silver); font-size: .92rem; }
+
+  /* Citát / o nás */
+  .about { padding: 128px 0; }
+  .about .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 80px; align-items: end; }
+  .about h2 { font-size: clamp(2rem, 4vw, 3.4rem); }
+  .about p { color: var(--silver); }
+  .about p + p { margin-top: 16px; }
+
+  /* Kontakt */
+  .contact { border-top: 1px solid var(--rule); padding: 112px 0 64px; }
+  .contact__phone { display: block; font-size: clamp(2.4rem, 8vw, 7.4rem); margin-bottom: 56px; transition: color .25s; }
+  .contact__phone:hover { color: var(--red); }
+  .contact__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; color: var(--silver); }
+  .contact__grid h3 { color: var(--white); font-size: 1rem; font-weight: 600; margin-bottom: 8px; }
+  .contact__grid table { border-collapse: collapse; }
+  .contact__grid td { padding: 2px 24px 2px 0; }
+
+  footer { padding: 32px 0; color: #6b7175; font-size: .85rem; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 24px; }
+
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  @media (max-width: 900px) {
+    .wrap { padding: 0 22px; }
+    .nav__links { display: none; }
+    .facts .wrap, .contact__grid { grid-template-columns: 1fr; }
+    .fact + .fact { border-left: 0; border-top: 1px solid var(--rule); padding-left: 0; }
+    .srv, .about .wrap { grid-template-columns: 1fr; gap: 8px; }
+    .about .wrap { gap: 32px; }
+    .inspect { grid-template-columns: 1fr; }
+    .inspect__img { min-height: 300px; }
+    .inspect__body { padding: 64px 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#"><img src="img/logo-svetle.png" alt="Craft Car Autoservis" /></a>
+    <nav class="nav__links">
+      <a href="#sluzby">Služby</a>
+      <a href="#kontrola">Kontrola před koupí</a>
+      <a href="#o-nas">O nás</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="tel:+420725500467" class="nav__phone">725 500 467</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="hero__img" src="../assets/img/hero-dilna.webp" alt="Mechanik prohlíží podvozek auta na zvedáku" />
+  <div class="wrap">
+    <h1 class="wide">Servis, který auto zná zespodu.</h1>
+    <div class="hero__row">
+      <p>Autoservis v Praze 5 – Zličíně. Přes 25 let praxe, diagnostika všech řídicích jednotek a cena, kterou znáte předem.</p>
+      <div class="hero__actions">
+        <a href="tel:+420725500467" class="btn btn--red">Objednat servis</a>
+        <a href="#kontrola" class="btn">Kontrola před koupí</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap">
+    <div class="fact"><b>25+ let</b><span>v pražských autoservisech</span></div>
+    <div class="fact"><b>Do druhého dne</b><span>většina větších oprav</span></div>
+    <div class="fact"><b>Cena předem</b><span>bez přirážek na faktuře</span></div>
+  </div>
+</section>
+
+<section class="services" id="sluzby">
+  <div class="wrap">
+    <h2 class="wide">Co pro vaše auto uděláme</h2>
+    <div class="srv"><h3>Diagnostika motoru</h3><p>Moderní diagnostické vybavení pro přesné určení závady. Žádné dohady, jen data.</p></div>
+    <div class="srv"><h3>Výměna oleje</h3><p>Motorový olej a olejový filtr. Obvykle hotovo do 30 minut.</p></div>
+    <div class="srv"><h3>Brzdy</h3><p>Výměna destiček, kotoučů i čelistí.</p></div>
+    <div class="srv"><h3>Kola a pneumatiky</h3><p>Přezutí, vyvážení, opravy defektů a skladování pneumatik.</p></div>
+    <div class="srv"><h3>Odtahová služba</h3><p>Vlastní valník. Auto odtáhneme a rovnou opravíme.</p></div>
+  </div>
+</section>
+
+<section class="inspect" id="kontrola">
+  <div class="inspect__img" role="img" aria-label="Auto na dílenském zvedáku"></div>
+  <div class="inspect__body">
+    <small>Nová služba</small>
+    <h2 class="wide">Kontrola ojetého vozu před koupí</h2>
+    <p>Prověříme spalovací vozy, hybridy i elektromobily včetně kondice baterie. Odhalíme skryté vady, spočítáme nutné investice a vyjednáme slevu.</p>
+    <div class="price-row">
+      <div><b>1 990 Kč</b><span>Na zvedáku ve Zličíně</span></div>
+      <div><b>2 990 Kč</b><span>Výjezd k prodejci</span></div>
+    </div>
+    <a href="../kontrola-ojeteho-vozu-praha/" class="btn">Všechny balíčky</a>
+  </div>
+</section>
+
+<section class="about" id="o-nas">
+  <div class="wrap">
+    <h2 class="wide">Řekneme vám rovně, co auto potřebuje.</h2>
+    <div>
+      <p>Jsme malý rodinný autoservis se sídlem v Praze 5 – Zličíně. Žádné zbytečné přemlouvání k opravám, které nepotřebujete.</p>
+      <p>Co je potřeba hned, co může počkat a kolik to bude stát. Nic víc, nic míň.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="kontakt">
+  <div class="wrap">
+    <a href="tel:+420725500467" class="contact__phone wide">725 500 467</a>
+    <div class="contact__grid">
+      <div><h3>Adresa</h3>Strojírenská 259/16<br />Praha 5 – Zličín</div>
+      <div><h3>Email</h3><a href="mailto:autoservis@bacraftcar.cz">autoservis@bacraftcar.cz</a></div>
+      <div><h3>Otevřeno</h3><table><tr><td>Po–Pá</td><td>8:00–17:00</td></tr><tr><td>So</td><td>8:00–12:00</td></tr><tr><td>Ne</td><td>zavřeno</td></tr></table></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Craft Car Autoservis</span><span>Mockup B – prémiová černá</span></div></footer>
+
+</body>
+</html>

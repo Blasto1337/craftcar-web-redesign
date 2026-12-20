@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Craft Car – návrhy designu</title>
+<meta name="robots" content="noindex" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; background: #eef1f2; color: #2a3033; padding: 56px 24px; }
+  .wrap { max-width: 1160px; margin: 0 auto; }
+  h1 { font-size: 2rem; margin-bottom: 8px; }
+  .intro { color: #596268; margin-bottom: 40px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+  a.card { display: block; background: #fff; border-radius: 12px; overflow: hidden; color: inherit; text-decoration: none; box-shadow: 0 6px 24px rgba(0,0,0,.08); transition: transform .2s; }
+  a.card:hover { transform: translateY(-3px); }
+  a.card:focus-visible { outline: 3px solid #e8000d; outline-offset: 3px; }
+  .card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
+  .card div { padding: 20px 22px 24px; }
+  .card h2 { font-size: 1.2rem; margin-bottom: 6px; }
+  .card p { color: #596268; font-size: .95rem; line-height: 1.55; }
+  .back { display: inline-block; margin-top: 40px; color: #e8000d; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Návrhy nového designu</h1>
+  <p class="intro">Tři směry pro hlavní stránku Craft Car. Obsah je stejný, liší se barvy, písmo a rozvržení.</p>
+  <div class="grid">
+    <a class="card" href="a-sousedsky.html"><img src="img/nahledy/a-sousedsky.webp" alt="" /><div><h2>A – Sousedský servis</h2><p>Čistý a přátelský, v barvách projektu. Světlé pozadí, zaoblené tvary, otevírací doba hned nahoře, postup „jak to u nás chodí“.</p></div></a>
+    <a class="card" href="b-premium.html"><img src="img/nahledy/b-premium.webp" alt="" /><div><h2>B – Prémiová černá</h2><p>Černá místo šedé, široké písmo Archivo, fotka přes celou obrazovku. Střídmá červená a hodně vzduchu.</p></div></a>
+    <a class="card" href="c-protokol.html"><img src="img/nahledy/c-protokol.webp" alt="" /><div><h2>C – Dílenský protokol</h2><p>Postavený na poctivosti: servisní protokol s výsledky kontroly, služby jako dílenský ceník s dobou opravy. Úzké nápisové písmo.</p></div></a>
+  </div>
+  <a class="back" href="../">Zpět na aktuální web</a>
+</div>
+</body>
+</html>
