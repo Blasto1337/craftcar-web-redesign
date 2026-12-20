@@ -227,17 +227,30 @@ ul { list-style: none; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: #545454;
+  background: #1c1f22;
   overflow: hidden;
 }
 
+/* Fotka dílny na pozadí, 60 % krytí */
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url('../img/hero-dilna.webp') 70% center / cover no-repeat;
+  opacity: 0.6;
+}
+
+/* Ztmavení vlevo, aby text seděl do stínu fotky */
 .hero__overlay {
-  display: none;
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(20,22,25,0.75) 0%, rgba(20,22,25,0.35) 45%, rgba(20,22,25,0) 75%);
 }
 
 .hero__content {
   position: relative;
   z-index: 1;
+  width: 100%;
   padding-top: calc(var(--nav-height) + 40px);
   padding-bottom: 80px;
 }
@@ -1139,6 +1152,15 @@ ul { list-style: none; }
 }
 
 @media (max-width: 768px) {
+  .hero::before {
+    background-image: url('../img/hero-dilna-1000.webp');
+    background-position: 62% center;
+  }
+
+  .hero__overlay {
+    background: linear-gradient(180deg, rgba(20,22,25,0.55) 0%, rgba(20,22,25,0.7) 100%);
+  }
+
   .nav__toggle {
     display: flex;
   }
