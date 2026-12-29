@@ -64,9 +64,9 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* ---------- Hero: fotka na pozadí, 70 % krytí ---------- */
+/* ---------- Hero: fotka na pozadí, 85 % krytí ---------- */
 .hero { position: relative; overflow: hidden; background: #1c2023; color: #fff; padding: 96px 0 104px; min-height: min(78svh, 720px); display: flex; align-items: center; }
-.hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; opacity: .7; }
+.hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; opacity: .85; }
 .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(89,98,104,.95) 0%, rgba(89,98,104,.7) 38%, rgba(89,98,104,0) 72%); }
 .hero .wrap { position: relative; z-index: 1; width: 100%; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: end; }
 .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.4rem); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; margin-bottom: 22px; max-width: 12em; }
