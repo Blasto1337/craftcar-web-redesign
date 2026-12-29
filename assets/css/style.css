@@ -249,3 +249,19 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .addons .new { background: var(--white); }
 .service h3 a:hover { color: var(--red); }
 @media (max-width: 900px) { .pricing__grid--3 { grid-template-columns: 1fr; } }
+
+/* ---------- Galerie fotek servisu ---------- */
+.gallery { background: var(--mist); padding: 88px 0; }
+.gallery .section-head { align-items: center; }
+.gallery__nav { display: flex; gap: 10px; }
+.gallery__btn { width: 48px; height: 48px; border-radius: 50%; border: 2px solid var(--line); background: var(--white); color: var(--ink); display: grid; place-items: center; cursor: pointer; transition: border-color .2s, color .2s; }
+.gallery__btn:hover { border-color: var(--red); color: var(--red); }
+.gallery__btn svg { width: 22px; height: 22px; }
+.gallery__track { display: grid; grid-auto-flow: column; grid-auto-columns: 42%; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.gallery__track::-webkit-scrollbar { display: none; }
+.gallery__track:focus-visible { outline: 2px solid var(--red); outline-offset: 4px; border-radius: 20px; }
+.gallery figure { scroll-snap-align: start; margin: 0; }
+.gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 20px; }
+.gallery figcaption { margin-top: 10px; color: var(--grey); font-size: .95rem; }
+@media (max-width: 900px) { .gallery { padding: 72px 0; } .gallery__track { grid-auto-columns: 70%; } }
+@media (max-width: 560px) { .gallery__track { grid-auto-columns: 86%; gap: 14px; } }

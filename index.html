@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/css/style.css?v=202612291506" />
+  <link rel="stylesheet" href="assets/css/style.css?v=202612291512" />
   <link rel="preload" as="image" href="assets/img/hero-dilna.webp" />
 </head>
 <body>
@@ -126,6 +126,24 @@
       </div>
     </section>
 
+    <section class="gallery" aria-label="Fotky servisu">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Jak to u nás vypadá</h2>
+          <div class="gallery__nav">
+            <button type="button" class="gallery__btn" data-dir="-1" aria-label="Předchozí fotka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button type="button" class="gallery__btn" data-dir="1" aria-label="Další fotka"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+          </div>
+        </div>
+        <div class="gallery__track" id="galleryTrack" tabindex="0">
+          <figure><img src="assets/img/servis-dilna-zvedak.webp" alt="Dílna se zvedákem a rozpracovaným autem" width="1400" height="1050" loading="lazy" /><figcaption>Dílna se zvedákem</figcaption></figure>
+          <figure><img src="assets/img/servis-dilna.webp" alt="Dílna se dvěma zvedáky a pneuservisem" width="1400" height="1050" loading="lazy" /><figcaption>Zvedáky a pneuservis</figcaption></figure>
+          <figure><img src="assets/img/servis-vjezd.webp" alt="Vjezd do servisu z dvora na Strojírenské" width="1400" height="1050" loading="lazy" /><figcaption>Vjezd z dvora</figcaption></figure>
+          <figure><img src="assets/img/servis-budova.webp" alt="Budova servisu ve Zličíně s parkováním před vjezdem" width="1400" height="1050" loading="lazy" /><figcaption>Parkování před servisem</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
     <section class="contact" id="kontakt">
       <div class="wrap">
         <div>
@@ -161,6 +179,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=202612291506"></script>
+  <script src="assets/js/main.js?v=202612291512"></script>
 </body>
 </html>

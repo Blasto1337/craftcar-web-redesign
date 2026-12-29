@@ -16,3 +16,19 @@ const setMenu = open => {
 navToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
 navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+// Galerie fotek: šipky posouvají o jednu fotku
+const track = document.getElementById('galleryTrack');
+if (track) {
+  const step = dir => {
+    const fig = track.querySelector('figure');
+    const gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+    track.scrollBy({ left: dir * (fig.offsetWidth + gap), behavior: 'smooth' });
+  };
+  document.querySelectorAll('.gallery__btn').forEach(btn =>
+    btn.addEventListener('click', () => step(Number(btn.dataset.dir))));
+  track.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+}
