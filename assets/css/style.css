@@ -104,6 +104,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .price-rows p { color: var(--grey); font-size: .96rem; max-width: 46em; }
 .price-rows b { font-size: 1.4rem; font-weight: 800; color: var(--red); white-space: nowrap; }
 .price-rows__link { align-items: center; }
+.price-rows b small { font-size: .9rem; font-weight: 600; color: var(--grey); }
 .steps { background: var(--mist); }
 
 /* ---------- Postup (skutečná posloupnost kroků) ---------- */
