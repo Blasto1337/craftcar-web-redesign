@@ -3,294 +3,143 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Craft Car Autoservis Praha 5 – Zličín. Diagnostika, opravy, přezutí, pneuservis, kontrola ojetého vozu před koupí. 25 let zkušeností. Zavolejte +420 725 500 467." />
+  <meta name="description" content="Craft Car Autoservis Praha 5 – Zličín. Diagnostika, opravy, přezutí, pneuservis, odtah a kontrola ojetého vozu před koupí. 25 let zkušeností. Zavolejte +420 725 500 467." />
   <title>Craft Car Autoservis | Praha 5 – Zličín</title>
-  <link rel="stylesheet" href="assets/css/style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preload" as="image" href="assets/img/hero-dilna.webp" />
 </head>
 <body>
 
-  <!-- NAVIGACE -->
+  <div class="topbar">
+    <div class="wrap">
+      <span>Po–Pá 8:00–17:00, So 8:00–12:00</span>
+      <a href="https://maps.google.com/?q=Strojírenská+259/16,+Praha+5+Zličín" target="_blank" rel="noopener noreferrer">Strojírenská 259/16, Praha 5 – Zličín</a>
+    </div>
+  </div>
+
   <header class="header" id="header">
-    <nav class="nav container">
-      <a href="#hero" class="nav__logo"><img src="assets/img/logo.png" alt="Craft Car" height="140" style="width:auto;background:transparent;"></a>
-      <button class="nav__toggle" id="navToggle" aria-label="Otevřít menu">
-        <span></span><span></span><span></span>
-      </button>
-      <ul class="nav__links" id="navLinks">
-        <li><a href="#o-nas" class="nav__link">O nás</a></li>
-        <li><a href="#sluzby" class="nav__link">Služby</a></li>
-        <li><a href="kontrola-ojeteho-vozu-praha/" class="nav__link">Kontrola před koupí</a></li>
-        <li><a href="#proc-my" class="nav__link">Proč my</a></li>
-        <li><a href="#kontakt" class="nav__link">Kontakt</a></li>
-        <li>
-          <a href="tel:+420725500467" class="btn btn--red nav__cta">Zavolat</a>
-        </li>
-      </ul>
-    </nav>
+    <div class="wrap nav">
+      <a href="./" class="nav__logo"><img src="assets/img/logo-tmave.png" alt="Craft Car Autoservis" width="128" height="52" /></a>
+      <nav class="nav__links" id="navLinks" aria-label="Hlavní menu">
+        <a href="#sluzby">Služby</a>
+        <a href="kontrola-ojeteho-vozu-praha/">Kontrola před koupí</a>
+        <a href="#o-nas">O nás</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a href="tel:+420725500467" class="btn btn--red nav__call">Zavolat</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    </div>
   </header>
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero" id="hero">
-      <div class="hero__overlay"></div>
-      <div class="container hero__content">
-        <span class="hero__label">Praha 5 – Zličín</span>
-        <h1 class="hero__title">Váš spolehlivý<br />autoservis v Praze</h1>
-        <p class="hero__sub">Opravíme vaše auto rychle, poctivě a za férovou cenu.<br />25 let zkušeností v pražských autoservisech.</p>
-        <div class="hero__actions">
-          <a href="tel:+420725500467" class="btn btn--red btn--lg">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            Zavolat
-          </a>
-          <a href="mailto:autoservis@bacraftcar.cz" class="btn btn--outline btn--lg">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-            Napsat email
-          </a>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Autoservis, kam se rádi vrátíte.</h1>
+          <p>Malý rodinný servis ve Zličíně. Řekneme vám rovně, co auto potřebuje, co počká a kolik to bude stát. Bez přemlouvání a bez překvapení na faktuře.</p>
+          <div class="hero__actions">
+            <a href="tel:+420725500467" class="btn btn--red">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              725 500 467
+            </a>
+            <a href="#sluzby" class="btn btn--ghost">Co opravujeme</a>
+          </div>
         </div>
-      </div>
-      <div class="hero__scroll-hint">
-        <span>Zjistit více</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-      </div>
-    </section>
-
-    <!-- O NÁS -->
-    <section class="about" id="o-nas">
-      <div class="container about__grid">
-        <div class="about__text">
-          <span class="section-label">O nás</span>
-          <h2 class="section-title">Autoservis, kde se k vám chovají jako k sousedovi</h2>
-          <p>Jsme malý rodinný autoservis se sídlem v Praze 5 – Zličíně. Náš tým má za sebou přes <strong>25 let zkušeností</strong> v pražských autoservisech a za tu dobu jsme se naučili jednu věc: zákazník potřebuje hlavně vědět, na čem je.</p>
-          <p>U nás žádné zbytečné přemlouvání k opravám, které nepotřebujete. Vždy vám řekneme rovně, co auto potřebuje, co může počkat a kolik to bude stát. Nic víc, nic míň.</p>
-          <a href="#kontakt" class="btn btn--red">Přijďte nás navštívit</a>
-        </div>
-        <div class="about__stats">
-          <div class="stat-card">
-            <span class="stat-card__number">25+</span>
-            <span class="stat-card__label">let zkušeností</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-card__number">7</span>
-            <span class="stat-card__label">specializací</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-card__number">Praha&nbsp;5</span>
-            <span class="stat-card__label">Zličín</span>
-          </div>
-          <div class="stat-card">
-            <span class="stat-card__number">férová</span>
-            <span class="stat-card__label">cena vždy</span>
+        <div class="hero__photo">
+          <img src="assets/img/hero-dilna.webp" alt="Mechanik prohlíží podvozek auta na zvedáku" width="2000" height="1125" />
+          <div class="sign">
+            <strong>25 let v pražských servisech</strong>
+            <span>Větší opravy obvykle zvládneme do druhého dne.</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SLUŽBY -->
     <section class="services" id="sluzby">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Co děláme</span>
-          <h2 class="section-title">Naše služby</h2>
-          <p class="section-desc">Od rychlé výměny oleje až po komplexní diagnostiku – postaráme se o vaše auto od A do Z.</p>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>S čím vám pomůžeme</h2>
+          <p>Od výměny oleje po diagnostiku. Co tu nenajdete, stačí zavolat a poradíme.</p>
         </div>
-        <a href="kontrola-ojeteho-vozu-praha/" class="feature-banner">
-          <div class="feature-banner__icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M8 11l2 2 4-4"/></svg>
-          </div>
+        <div class="service-list">
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg><div><h3>Diagnostika motoru</h3><p>Moderní vybavení pro přesné určení závady. Žádné dohady, jen data.</p></div></div>
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7c3 4 6 7.3 6 11.3a6 6 0 01-12 0c0-4 3-7.3 6-11.3z"/></svg><div><h3>Výměna oleje</h3><p>Olej i filtr, obvykle hotovo do 30 minut. Počkáte si u nás.</p></div></div>
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg><div><h3>Oprava brzd</h3><p>Destičky, kotouče i čelisti. Bezpečnost je na prvním místě.</p></div></div>
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><div><h3>Přezutí a pneuservis</h3><p>Přezutí, vyvážení, opravy defektů a uskladnění pneumatik.</p></div></div>
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><div><h3>Odtahová služba</h3><p>Auto vás nechalo ve štychu? Odtáhneme ho a rovnou opravíme.</p></div></div>
+          <div class="service"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg><div><h3>Pravidelná údržba</h3><p>Rozvody, oleje, brzdy a další servis podle plánu výrobce.</p></div></div>
+        </div>
+
+        <div class="new">
           <div>
-            <span class="feature-banner__badge">Nová služba</span>
-            <h3 class="feature-banner__title">Kontrola ojetého vozu před koupí</h3>
-            <p class="feature-banner__desc">Prověříme auto na zvedáku u nás na Zličíně nebo přímo u prodejce. Spalovací vozy, hybridy i elektromobily. Od 1 990 Kč.</p>
+            <span class="tag">Nově</span>
+            <h3>Kontrola ojetého auta před koupí</h3>
+            <p>Auto prověříme na zvedáku u nás ve Zličíně nebo přímo u prodejce. Spalovací vozy, hybridy i elektromobily. Najdeme skryté vady a vyjednáme slevu.</p>
           </div>
-          <span class="btn btn--red">Zobrazit balíčky</span>
-        </a>
-        <div class="services__grid">
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-            </div>
-            <h3 class="service-card__title">Diagnostika motoru</h3>
-            <p class="service-card__desc">Moderní diagnostické vybavení pro přesné určení závady. Žádné dohady, jen data.</p>
+          <div class="new__price">
+            <b>od 1 990 Kč</b>
+            <a href="kontrola-ojeteho-vozu-praha/" class="btn btn--red">Zobrazit balíčky</a>
           </div>
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h3 class="service-card__title">Výměna oleje</h3>
-            <p class="service-card__desc">Rychlá výměna motorového oleje a olejového filtru. Obvykle hotovo do 30 minut.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
-            </div>
-            <h3 class="service-card__title">Oprava brzd</h3>
-            <p class="service-card__desc">Výměna brzdových destiček, kotoučů i čelistí. Bezpečnost je na prvním místě.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </div>
-            <h3 class="service-card__title">Přezutí kol</h3>
-            <p class="service-card__desc">Přezutí a vyvážení kol na sezónu. Bez čekání, rychle a spolehlivě.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10H3M21 10V6a2 2 0 00-2-2H5a2 2 0 00-2 2v4M21 10l-2 8H5l-2-8"/><path d="M9 10v8M15 10v8"/></svg>
-            </div>
-            <h3 class="service-card__title">Odtahová služba</h3>
-            <p class="service-card__desc">Auto vás nechalo v štichu? Zavolejte nám, odtáhneme ho a rovnou opravíme.</p>
-          </div>
-
-          <div class="service-card">
-            <div class="service-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-            </div>
-            <h3 class="service-card__title">Pneuservis</h3>
-            <p class="service-card__desc">Oprava defektů, montáž, demontáž a skladování pneumatik. Vše na jednom místě.</p>
-          </div>
-
-        </div>
-        <div class="services__cta">
-          <p>Potřebujete něco jiného? Zavolejte nám, rádi poradíme.</p>
-          <a href="tel:+420725500467" class="btn btn--red">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            +420 725 500 467
-          </a>
         </div>
       </div>
     </section>
 
-    <!-- PROČ MY -->
-    <section class="why" id="proc-my">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-label">Proč my</span>
-          <h2 class="section-title">Co nás odlišuje</h2>
-        </div>
-        <div class="why__grid">
-
-          <div class="why-card">
-            <div class="why-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 100 7h5a3.5 3.5 0 110 7H6"/></svg>
-            </div>
-            <h3 class="why-card__title">Férová cena</h3>
-            <p class="why-card__desc">Cenu vám řekneme předem a od té se neodchýlíme. Žádné přirážky a žádná překvapení na faktuře.</p>
-          </div>
-
-          <div class="why-card why-card--accent">
-            <div class="why-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <h3 class="why-card__title">Rychlý servis</h3>
-            <p class="why-card__desc">Větší opravy zvládáme obvykle do druhého dne. U výměny oleje nebo přezutí počkáte jen chvíli.</p>
-          </div>
-
-          <div class="why-card">
-            <div class="why-card__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-            </div>
-            <h3 class="why-card__title">Zkušený tým</h3>
-            <p class="why-card__desc">Náš tým mechaniků má dohromady přes 25 let praxe. Osobní přístup a znalost vozu zákazníka.</p>
-          </div>
-
-        </div>
+    <section class="steps">
+      <div class="wrap">
+        <h2>Jak to u nás chodí</h2>
+        <ol>
+          <li><h3>Zavoláte</h3><p>Domluvíme termín, který vám vyhovuje.</p></li>
+          <li><h3>Přivezete auto</h3><p>Podíváme se na něj a řekneme, co je potřeba hned a co počká.</p></li>
+          <li><h3>Dostanete cenu předem</h3><p>Od ceny, kterou vám řekneme, se neodchýlíme.</p></li>
+          <li><h3>Vyzvednete si ho</h3><p>Větší opravy obvykle do druhého dne. Vysvětlíme, co jsme dělali.</p></li>
+        </ol>
       </div>
     </section>
 
-    <!-- KONTAKT -->
+    <section class="band" id="o-nas">
+      <div class="wrap">
+        <div>
+          <h2>Rodinný servis ze Zličína</h2>
+          <p>Náš tým má za sebou přes 25 let v pražských autoservisech. Za tu dobu jsme se naučili jednu věc: zákazník potřebuje hlavně vědět, na čem je.</p>
+          <p>Proto vám vždycky řekneme rovně, co auto potřebuje a kolik to bude stát. Nic víc, nic míň.</p>
+        </div>
+        <blockquote>„Autoservis, kde se k vám chovají jako k sousedovi.“</blockquote>
+      </div>
+    </section>
+
     <section class="contact" id="kontakt">
-      <div class="container contact__grid">
-
-        <div class="contact__info">
-          <span class="section-label">Kontakt</span>
-          <h2 class="section-title">Najdete nás v Zličíně</h2>
-          <p class="contact__intro">Zastavte se k nám nebo nám rovnou zavolejte. Rádi se domluvíme na termínu, který vám vyhovuje.</p>
-
-          <ul class="contact__list">
-            <li class="contact__item">
-              <div class="contact__item-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.72A2 2 0 012 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-              </div>
-              <div>
-                <span class="contact__item-label">Telefon</span>
-                <a href="tel:+420725500467" class="contact__item-value contact__item-value--link">+420 725 500 467</a>
-              </div>
-            </li>
-            <li class="contact__item">
-              <div class="contact__item-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
-              </div>
-              <div>
-                <span class="contact__item-label">Email</span>
-                <a href="mailto:autoservis@bacraftcar.cz" class="contact__item-value contact__item-value--link">autoservis@bacraftcar.cz</a>
-              </div>
-            </li>
-            <li class="contact__item">
-              <div class="contact__item-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <span class="contact__item-label">Adresa</span>
-                <a href="https://maps.google.com/?q=Strojírenská+259/16,+Praha+5+Zličín" target="_blank" rel="noopener noreferrer" class="contact__item-value contact__item-value--link">
-                  Strojírenská 259/16<br />Praha 5 – Zličín
-                </a>
-              </div>
-            </li>
-          </ul>
-
-          <div class="opening-hours">
-            <h3 class="opening-hours__title">Orientační otevírací doba</h3>
-            <table class="opening-hours__table">
-              <tbody>
-                <tr>
-                  <td>Pondělí – Pátek</td>
-                  <td><strong>8:00 – 17:00</strong></td>
-                </tr>
-                <tr>
-                  <td>Sobota</td>
-                  <td><strong>8:00 – 12:00</strong></td>
-                </tr>
-                <tr>
-                  <td>Neděle</td>
-                  <td class="closed">Zavřeno</td>
-                </tr>
-              </tbody>
-            </table>
-            <p class="opening-hours__note">Individuální domluvě jsme otevřeni – zavolejte nám.</p>
-          </div>
+      <div class="wrap">
+        <div>
+          <h2>Zastavte se, nebo zavolejte</h2>
+          <a href="tel:+420725500467" class="phone">+420 725 500 467</a>
+          <address>
+            <a href="https://maps.google.com/?q=Strojírenská+259/16,+Praha+5+Zličín" target="_blank" rel="noopener noreferrer">Strojírenská 259/16, Praha 5 – Zličín</a><br />
+            <a href="mailto:autoservis@bacraftcar.cz">autoservis@bacraftcar.cz</a>
+          </address>
+          <a href="https://maps.google.com/?q=Strojírenská+259/16,+Praha+5+Zličín" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">Navigovat k nám</a>
         </div>
-
-        <div class="contact__map">
-          <a href="https://maps.google.com/?q=Strojírenská+259/16,+Praha+5+Zličín" target="_blank" rel="noopener noreferrer" class="map-placeholder" aria-label="Otevřít v Google Maps">
-            <div class="map-placeholder__inner">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#E8000D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span class="map-placeholder__title">Strojírenská 259/16</span>
-              <span class="map-placeholder__sub">Praha 5 – Zličín</span>
-              <span class="map-placeholder__cta">Otevřít v Google Maps →</span>
-            </div>
-          </a>
+        <div class="hours">
+          <h3>Otevírací doba</h3>
+          <table>
+            <tr><td>Pondělí – Pátek</td><td>8:00 – 17:00</td></tr>
+            <tr><td>Sobota</td><td>8:00 – 12:00</td></tr>
+            <tr><td>Neděle</td><td>Zavřeno</td></tr>
+          </table>
+          <p>Po domluvě vám vyjdeme vstříc i mimo otevírací dobu.</p>
         </div>
-
       </div>
     </section>
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <span class="footer__logo">Craft Car Autoservis</span>
-      <p class="footer__copy">&copy; 2025 Craft Car Autoservis. Všechna práva vyhrazena.</p>
-      <a href="tel:+420725500467" class="footer__phone">+420 725 500 467</a>
+    <div class="wrap">
+      <span>&copy; 2026 Craft Car Autoservis, Praha 5 – Zličín</span>
+      <a href="tel:+420725500467">+420 725 500 467</a>
     </div>
   </footer>
 
