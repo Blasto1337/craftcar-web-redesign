@@ -112,8 +112,8 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 /* ---------- Postup (skutečná posloupnost kroků) ---------- */
 .steps { padding: 96px 0; }
 .steps h2 { margin-bottom: 44px; max-width: 16em; }
-.steps ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; counter-reset: s; }
-.steps li { counter-increment: s; }
+.steps ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; counter-reset: s; }
+.steps li { counter-increment: s; background: var(--white); border: 1.5px solid rgba(232,0,13,.35); border-radius: 20px; padding: 28px 24px; }
 .steps li::before { content: counter(s); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--red-soft); color: var(--red); font-weight: 800; font-size: 1.1rem; margin-bottom: 16px; }
 .steps h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
 .steps p { color: var(--grey); font-size: .98rem; }
