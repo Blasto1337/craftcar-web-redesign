@@ -125,6 +125,10 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .hours td:last-child { text-align: right; font-weight: 700; }
 .hours p { margin-top: 14px; font-size: .92rem; color: var(--grey); }
 
+/* ---------- Mapa ---------- */
+.contact .map { display: block; margin-top: 56px; }
+.map iframe { display: block; width: 100%; height: 420px; border: 0; border-radius: var(--radius); background: var(--mist); }
+
 /* ---------- Patička ---------- */
 .footer { border-top: 1px solid var(--line); padding: 28px 0; font-size: .9rem; color: var(--grey); }
 .footer .wrap { display: flex; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
@@ -212,5 +216,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
   .services, .steps, .band, .contact, .pricing, .addons { padding: 72px 0; }
   .steps ol, .reasons, .facts { grid-template-columns: 1fr; }
   .new, .price-card, .vip, .terms, .hours { padding: 28px 24px; }
+  .contact .map { margin-top: 40px; }
+  .map iframe { height: 320px; }
   .hero__actions .btn { flex: 1 1 auto; }
 }
