@@ -238,3 +238,14 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
   .map iframe { height: 320px; }
   .hero__actions .btn { flex: 1 1 auto; }
 }
+
+/* ---------- Odtahová služba ---------- */
+.cases { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.cases li { background: var(--white); border-radius: 20px; padding: 24px 26px; }
+.cases h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 4px; }
+.cases p { color: var(--grey); font-size: .96rem; }
+.pricing__grid--3 { grid-template-columns: repeat(3, 1fr); }
+.pricing__grid--3 .checklist { margin-bottom: 0; }
+.addons .new { background: var(--white); }
+.service h3 a:hover { color: var(--red); }
+@media (max-width: 900px) { .pricing__grid--3 { grid-template-columns: 1fr; } }
