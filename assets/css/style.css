@@ -65,15 +65,15 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 /* ---------- Hero: text vlevo, fotka v rámečku vpravo ---------- */
-.hero { padding: 48px 0 96px; }
+.hero { background: var(--grey); color: #fff; padding: 48px 0 96px; }
 .hero .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.4rem); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; margin-bottom: 22px; max-width: 12em; }
 .hero--sub h1 { font-size: clamp(2.2rem, 4.4vw, 3.5rem); }
-.hero p { font-size: 1.15rem; color: var(--grey); max-width: 30em; margin-bottom: 32px; }
+.hero p { font-size: 1.15rem; color: rgba(255,255,255,.88); max-width: 30em; margin-bottom: 32px; }
 .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
 .hero__photo { position: relative; }
 .hero__photo img { border-radius: 28px; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: 68% center; width: 100%; height: auto; }
-.sign { position: absolute; left: -36px; bottom: -32px; background: var(--white); border-radius: 20px; padding: 20px 24px; box-shadow: 0 18px 50px rgba(42,48,51,.16); max-width: 280px; }
+.sign { position: absolute; left: -36px; bottom: -32px; background: var(--white); color: var(--ink); border-radius: 20px; padding: 20px 24px; box-shadow: 0 18px 50px rgba(42,48,51,.16); max-width: 280px; }
 .sign strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
 .sign span { font-size: .92rem; color: var(--grey); }
 
@@ -227,7 +227,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
   body { font-size: 16px; }
   .wrap { padding-left: 20px; padding-right: 20px; }
   .nav__links { padding-left: 20px; padding-right: 20px; }
-  .hero { padding: 24px 0 72px; }
+  .hero { padding: 40px 0 72px; }
   .services, .steps, .band, .contact, .pricing, .addons, .pricelist { padding: 72px 0; }
   .price-rows li { grid-template-columns: 1fr; padding: 22px 22px; }
   .price-rows b { justify-self: start; }
