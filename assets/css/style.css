@@ -64,16 +64,16 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .nav__toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .nav__toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
-/* ---------- Hero: fotka na pozadí, 85 % krytí ---------- */
-.hero { position: relative; overflow: hidden; background: #1c2023; color: #fff; padding: 96px 0 104px; min-height: min(78svh, 720px); display: flex; align-items: center; }
-.hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% center; opacity: .85; }
-.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(89,98,104) 0%, rgb(89,98,104) 42%, rgba(89,98,104,0) 68%); }
-.hero .wrap { position: relative; z-index: 1; width: 100%; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: end; }
+/* ---------- Hero: text vlevo, fotka v rámečku vpravo ---------- */
+.hero { padding: 48px 0 96px; }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1.05fr; gap: 56px; align-items: center; }
 .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.4rem); font-weight: 800; line-height: 1.02; letter-spacing: -.035em; margin-bottom: 22px; max-width: 12em; }
 .hero--sub h1 { font-size: clamp(2.2rem, 4.4vw, 3.5rem); }
-.hero p { font-size: 1.15rem; color: rgba(255,255,255,.86); max-width: 30em; margin-bottom: 32px; }
+.hero p { font-size: 1.15rem; color: var(--grey); max-width: 30em; margin-bottom: 32px; }
 .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
-.sign { justify-self: end; background: var(--white); color: var(--ink); border-radius: 20px; padding: 20px 24px; box-shadow: 0 18px 50px rgba(0,0,0,.3); max-width: 280px; }
+.hero__photo { position: relative; }
+.hero__photo img { border-radius: 28px; aspect-ratio: 4 / 3.4; object-fit: cover; object-position: 68% center; width: 100%; height: auto; }
+.sign { position: absolute; left: -36px; bottom: -32px; background: var(--white); border-radius: 20px; padding: 20px 24px; box-shadow: 0 18px 50px rgba(42,48,51,.16); max-width: 280px; }
 .sign strong { display: block; font-size: 1.05rem; margin-bottom: 4px; }
 .sign span { font-size: .92rem; color: var(--grey); }
 
@@ -213,9 +213,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
   .nav__links a:hover, .nav__links a[aria-current="page"] { border-bottom-color: rgba(255,255,255,.16); color: #fff; }
   .nav__call { margin-left: auto; padding: 10px 18px; }
   .hero .wrap, .band .wrap, .contact .wrap, .vip { grid-template-columns: 1fr; gap: 48px; }
-  .hero { min-height: 0; padding: 72px 0 80px; }
-  .hero::after { background: linear-gradient(180deg, rgba(89,98,104,.7) 0%, rgba(89,98,104,.92) 100%); }
-  .sign { justify-self: start; }
+  .sign { left: 16px; bottom: -28px; }
   .price-rows { grid-template-columns: 1fr; }
   .vip { gap: 28px; }
   .service-list, .pricing__grid { grid-template-columns: 1fr; }
@@ -229,7 +227,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
   body { font-size: 16px; }
   .wrap { padding-left: 20px; padding-right: 20px; }
   .nav__links { padding-left: 20px; padding-right: 20px; }
-  .hero { padding: 56px 0 64px; }
+  .hero { padding: 24px 0 72px; }
   .services, .steps, .band, .contact, .pricing, .addons, .pricelist { padding: 72px 0; }
   .price-rows li { grid-template-columns: 1fr; padding: 22px 22px; }
   .price-rows b { justify-self: start; }
