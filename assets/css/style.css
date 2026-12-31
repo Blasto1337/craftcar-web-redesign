@@ -51,7 +51,7 @@ h2 { font-size: clamp(2rem, 3.6vw, 2.8rem); font-weight: 800; letter-spacing: -.
 .topbar a:hover { text-decoration: underline; }
 
 /* ---------- Hlavička ---------- */
-.header { position: sticky; top: 0; z-index: 50; background: var(--grey); color: #fff; transition: box-shadow .2s; }
+.header { position: sticky; top: 0; z-index: 50; background: var(--grey); color: #fff; border-bottom: 1px solid rgba(232,0,13,.7); transition: box-shadow .2s; }
 .header.scrolled { box-shadow: 0 6px 24px rgba(20,22,25,.25); }
 .nav { display: flex; align-items: center; gap: 32px; height: var(--header-h); }
 .nav__logo img { height: 52px; width: auto; }
